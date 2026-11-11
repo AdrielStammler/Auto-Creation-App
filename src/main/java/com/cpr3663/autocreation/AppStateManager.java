@@ -199,6 +199,10 @@ public class AppStateManager {
         this.currentEditor.set(Enums.Sections.EVENTS);
     }
 
+    public void setMetaEditing() {
+        this.currentEditor.set(Enums.Sections.META);
+    }
+
     public void setSelectedEvent(Event event) {
         setSelectedIndex(events.indexOf(event));
     }

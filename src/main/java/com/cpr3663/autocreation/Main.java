@@ -84,6 +84,7 @@ public class Main extends Application {
         AppStateManager.getInstance().fieldImageProperty().addListener(run(setField(splitPane)));
         AppStateManager.getInstance().robotSizeProperty().addListener(run(setField(splitPane)));
         AppStateManager.getInstance().openAutoNameProperty().addListener(run(() -> {
+            AppStateManager.getInstance().setMetaEditing();
             FileHelper.open();
             AppStateManager.getInstance().saveState();
         }));

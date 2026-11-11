@@ -8,7 +8,7 @@ public class Enums {
     }
 
     public enum Sections {
-        MENU,
+        META, // Essentially saying all sections should update as it is being modified by an outside force
         EVENTS,
         FIELD,
         EDITOR

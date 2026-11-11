@@ -84,6 +84,7 @@ public class FileHelper {
         AppStateManager.getInstance().setEvents(events);
         AppStateManager.getInstance().setSelectedIndex(events.size() - 1);
         if (openingIsViaUser) Toast.show("Opened " + autoName);
+        AppStateManager.getInstance().setIsSaved(true);
     }
 
     public static void delete() {
